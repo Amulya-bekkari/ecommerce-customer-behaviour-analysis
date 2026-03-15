@@ -1,0 +1,29 @@
+POWER BI DASHBOARD STRUCTURE
+
+PAGE 1 – SALES OVERVIEW
+Cards:
+• Total Sales
+• Average Purchase
+• Total Customers
+
+Charts:
+• Bar Chart – Category vs Total Sales
+• Pie Chart – Payment Method Share
+
+PAGE 2 – CUSTOMER BEHAVIOUR
+Charts:
+• Histogram – Purchase Frequency
+• Histogram – Age Distribution
+• Bar Chart – Ratings Distribution
+
+PAGE 3 – SALES TREND
+Charts:
+• Line Chart – Day of Week vs Total Sales
+• Stacked Bar – Category vs Sales
+
+DAX MEASURES:
+
+Total Sales = SUM(ecommerce_customer_data[purchase_amount])
+Average Purchase = AVERAGE(ecommerce_customer_data[purchase_amount])
+Total Customers = DISTINCTCOUNT(ecommerce_customer_data[customer_id])
+Total Transactions = COUNT(ecommerce_customer_data[purchase_amount])

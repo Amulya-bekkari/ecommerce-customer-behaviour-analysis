@@ -1,0 +1,1001 @@
+customer_id,age,gender,category,purchase_amount,purchase_frequency,day_of_week,payment_method,rating
+1,18,Female,Electronics,748.04,7,Thu,Debit Card,5
+2,21,Male,Beauty,474.35,23,Thu,COD,1
+3,21,Male,Sports,934.31,24,Sun,UPI,1
+4,57,Female,Beauty,1086.16,2,Fri,Credit Card,3
+5,27,Female,Home,1499.24,24,Thu,Credit Card,4
+6,37,Female,Electronics,415.13,24,Wed,Credit Card,3
+7,39,Female,Electronics,978.97,20,Sat,UPI,1
+8,54,Female,Fashion,2410.8,9,Tue,Credit Card,5
+9,41,Female,Sports,1741.07,8,Tue,Credit Card,4
+10,24,Female,Fashion,99.07,12,Sun,COD,3
+11,42,Male,Electronics,39.2,24,Mon,UPI,3
+12,42,Female,Sports,793.04,18,Wed,UPI,4
+13,30,Male,Beauty,462.83,23,Thu,UPI,1
+14,19,Male,Beauty,2365.47,9,Sun,Debit Card,4
+15,56,Female,Sports,1534.18,1,Sat,Credit Card,3
+16,57,Male,Home,153.72,12,Wed,COD,2
+17,41,Male,Beauty,802.55,5,Sun,Credit Card,4
+18,42,Female,Fashion,2027.05,4,Thu,UPI,5
+19,35,Male,Beauty,2329.65,14,Thu,Debit Card,3
+20,55,Female,Beauty,1195.22,9,Tue,UPI,3
+21,43,Male,Home,1706.89,7,Sat,Debit Card,2
+22,31,Male,Beauty,325.29,11,Fri,UPI,2
+23,26,Female,Fashion,462.65,10,Sun,COD,2
+24,27,Male,Fashion,276.6,10,Mon,Debit Card,2
+25,38,Male,Fashion,1193.27,23,Tue,UPI,1
+26,34,Female,Electronics,190.63,21,Sun,COD,4
+27,23,Female,Beauty,555.34,5,Thu,Credit Card,5
+28,33,Male,Beauty,1290.16,8,Mon,UPI,5
+29,18,Male,Sports,1145.15,17,Sun,Debit Card,3
+30,36,Female,Home,860.48,19,Thu,COD,1
+31,53,Male,Electronics,781.46,15,Sun,Debit Card,3
+32,42,Female,Beauty,1157.26,15,Tue,UPI,5
+33,47,Female,Fashion,518.33,24,Sun,COD,4
+34,37,Male,Electronics,466.4,15,Thu,Credit Card,1
+35,37,Female,Electronics,2940.61,21,Mon,Credit Card,1
+36,32,Female,Fashion,1145.34,4,Thu,Credit Card,5
+37,57,Male,Sports,1872.0,17,Tue,Credit Card,3
+38,50,Female,Beauty,339.45,4,Thu,COD,4
+39,19,Male,Home,1522.05,11,Sun,Debit Card,1
+40,27,Male,Sports,747.87,1,Mon,Debit Card,3
+41,50,Male,Home,419.6,22,Wed,Credit Card,1
+42,49,Female,Home,672.81,10,Wed,Credit Card,3
+43,28,Male,Beauty,1073.89,15,Fri,UPI,2
+44,41,Male,Electronics,508.9,2,Fri,Credit Card,3
+45,53,Male,Fashion,1636.93,19,Tue,UPI,5
+46,29,Male,Home,523.53,2,Sat,COD,4
+47,46,Female,Sports,2823.01,20,Sun,Credit Card,1
+48,52,Female,Beauty,610.56,13,Thu,COD,3
+49,18,Male,Beauty,1235.43,21,Sat,Debit Card,5
+50,18,Female,Sports,585.49,3,Thu,Credit Card,4
+51,54,Female,Home,803.05,11,Sun,UPI,3
+52,23,Female,Home,1056.49,20,Thu,Debit Card,3
+53,56,Male,Home,889.82,10,Tue,COD,1
+54,58,Female,Sports,579.11,18,Sun,Debit Card,2
+55,35,Female,Home,360.54,15,Tue,COD,1
+56,33,Female,Sports,288.33,14,Sat,Credit Card,2
+57,22,Female,Beauty,1235.81,2,Sun,UPI,4
+58,59,Female,Sports,1179.79,23,Thu,COD,1
+59,49,Male,Fashion,1410.96,21,Mon,COD,5
+60,19,Female,Electronics,747.84,11,Tue,UPI,5
+61,19,Female,Electronics,1298.37,4,Sun,UPI,5
+62,57,Male,Fashion,2209.56,18,Sun,Debit Card,5
+63,59,Male,Sports,1413.79,1,Sun,Debit Card,2
+64,53,Male,Electronics,865.23,14,Fri,Credit Card,3
+65,56,Male,Fashion,634.87,18,Mon,COD,4
+66,29,Female,Home,1315.48,8,Sat,UPI,5
+67,36,Female,Fashion,3173.81,1,Wed,UPI,4
+68,45,Female,Electronics,1149.71,15,Thu,Debit Card,1
+69,18,Female,Sports,917.95,21,Fri,COD,2
+70,32,Female,Sports,903.94,12,Fri,Debit Card,2
+71,53,Male,Sports,1062.8,10,Fri,UPI,2
+72,30,Female,Electronics,437.02,24,Fri,COD,3
+73,38,Male,Home,1874.19,10,Sun,Credit Card,3
+74,29,Male,Sports,1318.13,2,Sat,Credit Card,2
+75,22,Male,Beauty,2756.24,10,Thu,Credit Card,3
+76,24,Female,Home,1934.13,16,Fri,Debit Card,4
+77,22,Female,Fashion,2116.6,9,Sat,Credit Card,4
+78,21,Male,Beauty,921.16,9,Fri,Debit Card,4
+79,30,Male,Home,388.28,18,Mon,UPI,4
+80,54,Male,Electronics,373.97,5,Sat,UPI,1
+81,58,Male,Beauty,691.32,18,Tue,UPI,1
+82,32,Male,Home,814.89,2,Wed,UPI,2
+83,33,Male,Home,1310.64,22,Sun,Debit Card,5
+84,38,Female,Home,860.88,17,Thu,UPI,3
+85,53,Male,Home,319.62,21,Wed,UPI,3
+86,41,Male,Sports,266.79,9,Wed,COD,2
+87,33,Male,Beauty,611.81,24,Sat,Credit Card,3
+88,31,Male,Home,523.57,5,Tue,Debit Card,4
+89,39,Male,Fashion,1506.34,12,Thu,UPI,3
+90,23,Female,Home,785.82,13,Mon,Debit Card,2
+91,59,Male,Sports,1920.92,16,Tue,Debit Card,3
+92,53,Female,Beauty,495.24,14,Fri,Debit Card,2
+93,18,Male,Beauty,1404.75,6,Sun,COD,3
+94,49,Male,Home,2018.41,17,Fri,Debit Card,4
+95,23,Female,Home,1183.05,19,Wed,Credit Card,5
+96,48,Male,Fashion,1501.48,12,Mon,COD,1
+97,18,Female,Beauty,2598.7,15,Wed,COD,1
+98,54,Female,Beauty,1085.7,3,Sat,UPI,4
+99,52,Female,Beauty,560.3,2,Sun,UPI,3
+100,47,Female,Electronics,2103.62,10,Sun,Debit Card,2
+101,21,Female,Beauty,396.32,2,Fri,Credit Card,3
+102,52,Female,Beauty,271.08,9,Thu,Credit Card,4
+103,31,Male,Fashion,523.34,20,Tue,Credit Card,2
+104,57,Female,Fashion,409.22,4,Mon,Debit Card,5
+105,39,Male,Sports,1980.12,23,Tue,COD,2
+106,27,Male,Fashion,703.43,13,Tue,Debit Card,1
+107,18,Female,Beauty,1655.15,21,Wed,UPI,3
+108,28,Female,Beauty,1300.55,5,Sun,COD,5
+109,41,Female,Beauty,1778.45,22,Sun,Credit Card,5
+110,20,Male,Fashion,2627.83,13,Fri,UPI,2
+111,52,Female,Home,881.89,21,Mon,UPI,1
+112,53,Female,Electronics,1539.45,24,Tue,Credit Card,1
+113,48,Male,Sports,775.27,11,Mon,COD,1
+114,21,Female,Home,2600.43,19,Sun,COD,5
+115,36,Male,Electronics,1645.46,5,Mon,Debit Card,2
+116,53,Female,Fashion,535.26,2,Fri,Debit Card,5
+117,38,Male,Sports,1269.21,6,Tue,Credit Card,1
+118,35,Female,Sports,1700.83,13,Sun,UPI,1
+119,45,Male,Fashion,1557.32,22,Mon,Credit Card,2
+120,32,Female,Home,955.87,18,Mon,UPI,1
+121,59,Female,Electronics,3510.45,9,Tue,Credit Card,5
+122,19,Male,Beauty,879.03,13,Tue,Credit Card,2
+123,54,Female,Beauty,1484.83,17,Tue,Credit Card,5
+124,28,Female,Electronics,342.71,1,Wed,Credit Card,4
+125,40,Male,Beauty,1479.83,22,Tue,Debit Card,4
+126,58,Male,Home,361.27,4,Fri,Credit Card,5
+127,29,Female,Fashion,913.31,22,Mon,UPI,3
+128,20,Male,Beauty,1875.31,21,Wed,UPI,1
+129,34,Female,Fashion,1712.12,18,Tue,UPI,4
+130,50,Female,Beauty,836.18,18,Sun,Credit Card,5
+131,18,Male,Beauty,449.78,12,Sun,Debit Card,2
+132,56,Male,Sports,2379.36,19,Thu,COD,5
+133,37,Female,Beauty,1197.86,4,Wed,COD,4
+134,58,Male,Sports,1124.69,22,Wed,UPI,1
+135,31,Female,Electronics,310.59,14,Sat,Debit Card,5
+136,48,Male,Beauty,560.92,12,Sun,COD,4
+137,42,Female,Beauty,171.09,3,Wed,UPI,5
+138,20,Female,Beauty,766.24,20,Wed,Debit Card,5
+139,21,Female,Sports,180.59,2,Mon,UPI,4
+140,48,Female,Beauty,1230.05,10,Sat,Debit Card,3
+141,52,Female,Home,698.01,24,Sun,Credit Card,2
+142,31,Female,Electronics,439.35,10,Mon,Debit Card,2
+143,58,Female,Fashion,349.22,20,Sat,UPI,2
+144,26,Male,Fashion,590.42,5,Wed,UPI,4
+145,37,Male,Sports,469.37,17,Thu,Credit Card,3
+146,49,Male,Electronics,264.14,2,Tue,UPI,1
+147,26,Female,Electronics,670.46,12,Sat,COD,1
+148,44,Male,Fashion,428.09,14,Sat,COD,1
+149,20,Male,Sports,1229.57,9,Wed,COD,3
+150,21,Male,Home,737.54,12,Wed,Debit Card,1
+151,32,Male,Electronics,592.76,15,Tue,Credit Card,4
+152,50,Female,Fashion,1046.73,2,Mon,COD,5
+153,22,Female,Home,530.77,16,Sat,COD,1
+154,21,Male,Home,599.75,15,Wed,UPI,5
+155,29,Female,Home,2061.86,15,Wed,UPI,3
+156,40,Female,Beauty,757.71,24,Wed,COD,2
+157,31,Female,Home,805.34,12,Wed,Debit Card,5
+158,29,Female,Home,118.59,22,Tue,Debit Card,5
+159,34,Female,Fashion,2379.52,3,Mon,Debit Card,1
+160,42,Male,Sports,582.36,5,Thu,Debit Card,5
+161,47,Female,Beauty,1913.88,15,Tue,COD,1
+162,39,Male,Fashion,207.56,10,Thu,UPI,2
+163,43,Female,Fashion,934.87,2,Sun,COD,5
+164,34,Male,Home,1388.31,4,Thu,Debit Card,2
+165,37,Male,Beauty,1382.95,18,Tue,Credit Card,2
+166,51,Female,Sports,515.83,2,Mon,Credit Card,1
+167,58,Male,Sports,495.1,17,Mon,COD,2
+168,50,Female,Fashion,767.26,3,Sat,COD,5
+169,54,Male,Beauty,1064.61,2,Mon,UPI,5
+170,24,Male,Fashion,721.76,16,Tue,Debit Card,1
+171,39,Female,Fashion,824.56,17,Tue,COD,2
+172,49,Male,Sports,485.81,11,Fri,UPI,2
+173,31,Female,Sports,1914.11,7,Sun,UPI,2
+174,25,Male,Fashion,395.81,6,Tue,COD,2
+175,42,Female,Sports,715.77,11,Fri,Credit Card,4
+176,33,Male,Sports,2896.75,7,Thu,Debit Card,1
+177,59,Male,Home,731.72,10,Tue,COD,3
+178,36,Female,Home,1487.32,7,Fri,UPI,3
+179,58,Female,Electronics,1616.09,6,Mon,COD,4
+180,33,Male,Electronics,967.88,9,Sat,Credit Card,2
+181,29,Female,Fashion,413.83,18,Thu,Credit Card,5
+182,56,Male,Fashion,1391.71,24,Tue,UPI,2
+183,47,Male,Fashion,134.96,23,Sat,Debit Card,2
+184,19,Male,Fashion,670.23,4,Wed,COD,3
+185,49,Female,Sports,735.17,16,Sun,COD,4
+186,42,Female,Electronics,612.78,7,Thu,Debit Card,1
+187,42,Female,Fashion,879.99,15,Sat,UPI,2
+188,21,Male,Home,768.89,21,Thu,Credit Card,1
+189,36,Male,Sports,850.42,7,Fri,Debit Card,1
+190,21,Male,Electronics,375.4,23,Tue,UPI,4
+191,30,Female,Sports,1186.05,11,Fri,Debit Card,5
+192,56,Male,Beauty,582.28,8,Thu,UPI,2
+193,53,Female,Fashion,854.06,17,Mon,Debit Card,3
+194,40,Female,Home,707.28,20,Tue,COD,3
+195,23,Female,Electronics,395.75,3,Tue,Credit Card,3
+196,41,Female,Sports,1234.98,20,Sat,UPI,1
+197,50,Female,Electronics,4378.4,8,Sat,UPI,5
+198,29,Male,Beauty,2398.34,13,Sun,UPI,5
+199,58,Male,Home,1089.02,20,Tue,COD,4
+200,38,Male,Sports,2362.26,20,Sat,UPI,1
+201,28,Male,Beauty,1501.57,20,Mon,COD,5
+202,55,Female,Home,2240.77,16,Thu,COD,3
+203,46,Female,Fashion,309.48,16,Wed,COD,3
+204,58,Female,Electronics,399.55,24,Thu,Debit Card,3
+205,20,Male,Beauty,1294.25,20,Mon,UPI,5
+206,45,Male,Electronics,1434.03,9,Fri,Credit Card,3
+207,37,Female,Electronics,421.66,14,Fri,COD,5
+208,43,Male,Beauty,465.7,7,Sat,Debit Card,5
+209,41,Male,Beauty,563.51,7,Wed,Debit Card,2
+210,38,Male,Sports,1475.88,3,Fri,COD,3
+211,47,Female,Home,1555.44,11,Mon,UPI,5
+212,21,Male,Fashion,3104.77,20,Wed,COD,5
+213,53,Female,Home,1159.61,5,Mon,Credit Card,3
+214,57,Male,Fashion,343.91,7,Tue,Credit Card,3
+215,27,Female,Fashion,294.71,6,Fri,Debit Card,3
+216,27,Male,Sports,757.18,22,Sat,COD,4
+217,59,Male,Home,1804.51,15,Sun,UPI,3
+218,41,Female,Beauty,1031.88,19,Tue,COD,2
+219,21,Female,Electronics,195.89,2,Thu,Debit Card,1
+220,44,Female,Sports,2408.63,13,Sun,COD,5
+221,21,Male,Sports,1716.09,22,Sun,UPI,3
+222,49,Female,Sports,1934.59,13,Tue,COD,4
+223,27,Male,Beauty,751.47,15,Fri,Credit Card,5
+224,28,Female,Electronics,238.0,19,Thu,COD,5
+225,45,Male,Fashion,882.91,21,Fri,UPI,2
+226,25,Male,Beauty,1584.21,5,Fri,UPI,4
+227,57,Male,Home,1028.91,10,Fri,UPI,5
+228,39,Female,Home,551.54,18,Mon,COD,2
+229,51,Male,Beauty,1743.95,16,Sat,COD,4
+230,52,Female,Sports,605.17,5,Sun,Debit Card,4
+231,52,Male,Beauty,1622.58,13,Fri,Debit Card,3
+232,42,Male,Electronics,48.62,7,Thu,Debit Card,4
+233,51,Male,Fashion,3106.4,3,Thu,COD,2
+234,23,Male,Fashion,591.96,20,Wed,Debit Card,4
+235,58,Female,Fashion,1277.13,11,Fri,Debit Card,4
+236,54,Male,Fashion,174.22,20,Mon,Credit Card,4
+237,18,Male,Sports,540.66,10,Fri,COD,3
+238,29,Female,Home,843.18,5,Sat,Credit Card,5
+239,52,Male,Home,401.9,10,Sun,UPI,4
+240,23,Female,Beauty,557.05,12,Thu,Credit Card,1
+241,34,Female,Fashion,2311.11,8,Tue,COD,5
+242,26,Male,Home,867.97,6,Sun,COD,1
+243,19,Male,Electronics,1359.43,14,Fri,Debit Card,4
+244,35,Female,Beauty,310.8,3,Mon,UPI,3
+245,53,Female,Sports,150.77,15,Thu,Credit Card,2
+246,45,Female,Home,367.76,1,Fri,COD,5
+247,58,Female,Fashion,861.92,1,Sat,COD,4
+248,54,Female,Sports,135.47,13,Sun,UPI,1
+249,43,Female,Electronics,595.17,20,Sun,Debit Card,4
+250,21,Female,Electronics,440.33,11,Wed,Debit Card,2
+251,57,Female,Electronics,1159.15,11,Tue,Credit Card,4
+252,53,Male,Sports,696.02,24,Sun,Debit Card,1
+253,48,Female,Home,934.82,10,Thu,UPI,1
+254,47,Male,Home,849.71,20,Wed,UPI,4
+255,51,Male,Fashion,1801.73,18,Thu,COD,4
+256,36,Female,Sports,1024.25,20,Sat,UPI,5
+257,35,Female,Home,2093.26,23,Tue,Credit Card,3
+258,47,Male,Beauty,381.87,24,Wed,COD,2
+259,38,Male,Fashion,772.24,21,Wed,UPI,3
+260,20,Female,Home,651.7,14,Tue,COD,4
+261,23,Female,Beauty,812.56,19,Sat,UPI,3
+262,55,Female,Fashion,1145.61,17,Tue,Debit Card,2
+263,30,Female,Electronics,1842.91,19,Sat,Credit Card,3
+264,20,Male,Electronics,3905.44,2,Tue,Credit Card,2
+265,45,Male,Beauty,808.47,16,Thu,Credit Card,1
+266,39,Male,Electronics,2875.16,1,Sat,Credit Card,1
+267,57,Male,Beauty,481.94,15,Thu,Debit Card,4
+268,57,Male,Fashion,653.26,10,Mon,COD,3
+269,29,Male,Home,292.98,7,Wed,Credit Card,1
+270,40,Male,Fashion,2074.05,20,Wed,Credit Card,3
+271,48,Female,Beauty,128.02,16,Sun,UPI,1
+272,35,Female,Sports,1720.32,4,Sat,COD,4
+273,24,Female,Sports,382.65,7,Fri,Credit Card,1
+274,25,Female,Beauty,532.93,23,Wed,Credit Card,1
+275,36,Male,Electronics,970.19,16,Mon,COD,2
+276,46,Male,Beauty,457.83,22,Mon,COD,4
+277,37,Female,Home,324.36,20,Tue,Debit Card,5
+278,59,Male,Fashion,874.62,11,Wed,Credit Card,3
+279,47,Male,Beauty,3182.84,14,Mon,COD,5
+280,39,Male,Home,244.2,10,Tue,COD,5
+281,27,Male,Sports,2684.28,5,Sun,Credit Card,2
+282,43,Female,Beauty,1936.66,17,Sat,COD,5
+283,50,Female,Electronics,523.33,16,Mon,Debit Card,1
+284,45,Female,Beauty,675.65,15,Wed,Debit Card,2
+285,27,Female,Sports,2154.36,9,Sun,Credit Card,2
+286,46,Male,Home,2020.72,1,Sun,COD,2
+287,35,Female,Beauty,119.4,14,Sun,Debit Card,4
+288,59,Male,Beauty,827.77,18,Wed,Credit Card,5
+289,18,Female,Electronics,845.31,15,Tue,COD,2
+290,40,Male,Beauty,511.18,5,Wed,COD,1
+291,34,Female,Fashion,1272.95,1,Tue,UPI,1
+292,54,Male,Beauty,389.18,13,Wed,Debit Card,2
+293,48,Male,Home,102.9,13,Fri,COD,4
+294,42,Male,Fashion,110.06,10,Tue,COD,3
+295,21,Male,Electronics,430.67,11,Fri,Debit Card,2
+296,26,Male,Home,1887.87,21,Sat,Debit Card,3
+297,45,Male,Electronics,1502.03,14,Wed,Credit Card,4
+298,47,Male,Beauty,296.6,21,Sun,UPI,2
+299,41,Male,Beauty,832.26,19,Sat,UPI,2
+300,50,Male,Beauty,1809.92,19,Thu,Credit Card,1
+301,37,Female,Sports,3298.1,18,Wed,COD,2
+302,26,Female,Sports,1228.85,6,Sat,COD,2
+303,25,Female,Sports,199.35,24,Sat,Debit Card,2
+304,41,Female,Fashion,121.49,6,Sun,UPI,1
+305,31,Female,Sports,2362.02,21,Sun,COD,3
+306,35,Male,Beauty,724.7,23,Thu,UPI,1
+307,18,Female,Beauty,589.26,22,Wed,COD,1
+308,29,Female,Electronics,1138.82,20,Tue,Credit Card,2
+309,46,Male,Home,1261.89,16,Mon,Debit Card,2
+310,54,Female,Home,455.95,24,Tue,Debit Card,5
+311,43,Female,Fashion,85.98,14,Sat,UPI,5
+312,50,Male,Home,601.51,11,Thu,COD,4
+313,32,Female,Fashion,462.83,1,Wed,Debit Card,5
+314,40,Female,Electronics,1021.29,22,Wed,COD,2
+315,46,Male,Beauty,285.64,9,Wed,COD,4
+316,38,Male,Beauty,1265.52,23,Mon,Credit Card,3
+317,36,Male,Fashion,518.57,7,Mon,COD,5
+318,22,Male,Sports,765.76,6,Tue,Credit Card,5
+319,40,Female,Electronics,320.56,24,Sat,COD,2
+320,53,Female,Beauty,284.01,16,Tue,UPI,2
+321,37,Female,Beauty,728.81,15,Thu,Credit Card,1
+322,25,Male,Electronics,1145.97,2,Mon,UPI,1
+323,26,Female,Fashion,252.97,17,Fri,COD,5
+324,31,Male,Sports,115.69,17,Tue,Debit Card,5
+325,23,Female,Fashion,894.97,16,Sat,UPI,4
+326,18,Male,Electronics,558.27,3,Sun,Credit Card,5
+327,26,Female,Home,432.92,6,Fri,COD,2
+328,33,Female,Fashion,1334.94,9,Tue,UPI,2
+329,33,Male,Home,457.03,17,Sat,Debit Card,4
+330,29,Male,Electronics,320.05,7,Fri,Credit Card,3
+331,22,Male,Home,910.14,20,Sun,Debit Card,3
+332,57,Female,Beauty,2120.29,8,Sun,COD,2
+333,46,Female,Home,217.86,6,Fri,UPI,1
+334,44,Male,Sports,1597.82,1,Tue,UPI,3
+335,28,Male,Sports,1113.59,20,Mon,Credit Card,1
+336,45,Male,Electronics,1441.21,24,Tue,Debit Card,2
+337,53,Male,Sports,1121.09,21,Mon,COD,2
+338,59,Female,Home,1337.38,15,Wed,Debit Card,1
+339,36,Male,Beauty,1144.86,7,Sat,UPI,2
+340,52,Male,Electronics,601.05,9,Sat,Credit Card,5
+341,48,Female,Fashion,1308.59,3,Wed,Debit Card,2
+342,36,Female,Beauty,413.21,18,Wed,UPI,5
+343,41,Male,Fashion,564.88,16,Sun,UPI,4
+344,19,Female,Electronics,1882.44,11,Sat,UPI,1
+345,24,Male,Fashion,331.18,19,Wed,Debit Card,3
+346,48,Female,Beauty,1698.74,9,Thu,Debit Card,4
+347,34,Female,Sports,170.57,20,Sun,UPI,1
+348,44,Male,Electronics,823.18,11,Thu,UPI,3
+349,53,Female,Sports,1884.19,7,Tue,COD,5
+350,27,Male,Sports,327.7,15,Sun,Debit Card,3
+351,31,Male,Sports,478.0,16,Fri,Credit Card,5
+352,24,Female,Beauty,1912.26,18,Thu,Credit Card,2
+353,56,Female,Home,664.36,24,Thu,Debit Card,2
+354,57,Male,Sports,696.29,10,Fri,Debit Card,5
+355,26,Female,Home,368.76,13,Thu,UPI,4
+356,31,Female,Electronics,315.95,4,Fri,Credit Card,3
+357,25,Female,Fashion,1126.43,17,Thu,COD,5
+358,34,Male,Sports,1410.9,22,Wed,COD,4
+359,40,Female,Home,1098.44,13,Sat,UPI,3
+360,33,Female,Electronics,973.27,24,Sun,Debit Card,4
+361,43,Male,Beauty,436.96,16,Fri,UPI,5
+362,26,Female,Electronics,683.87,22,Sun,Credit Card,3
+363,53,Male,Beauty,388.74,23,Wed,UPI,3
+364,24,Male,Fashion,805.06,4,Tue,UPI,4
+365,35,Male,Fashion,1431.5,10,Fri,UPI,2
+366,25,Male,Home,715.6,7,Fri,Debit Card,3
+367,38,Female,Beauty,496.78,1,Mon,Credit Card,4
+368,43,Male,Beauty,1075.25,16,Thu,COD,2
+369,20,Male,Fashion,1140.34,13,Sun,Credit Card,1
+370,34,Male,Electronics,532.33,10,Fri,UPI,4
+371,41,Female,Electronics,1356.33,15,Sun,Credit Card,3
+372,42,Male,Home,924.87,6,Mon,Debit Card,1
+373,22,Male,Fashion,439.5,18,Sat,COD,5
+374,54,Male,Fashion,1135.71,10,Mon,COD,1
+375,41,Male,Sports,687.78,4,Mon,COD,1
+376,48,Male,Home,971.75,17,Sat,UPI,1
+377,43,Male,Fashion,337.64,20,Wed,Debit Card,2
+378,38,Male,Sports,1434.49,19,Mon,UPI,2
+379,51,Male,Beauty,2236.49,12,Fri,UPI,2
+380,55,Male,Sports,1280.64,18,Tue,Debit Card,1
+381,41,Male,Fashion,725.89,18,Thu,UPI,3
+382,45,Male,Electronics,2011.9,2,Sat,COD,3
+383,47,Male,Home,574.43,8,Wed,COD,1
+384,51,Female,Beauty,577.01,9,Sat,Debit Card,1
+385,40,Female,Electronics,60.97,15,Mon,COD,3
+386,25,Male,Home,1490.6,15,Mon,UPI,4
+387,59,Female,Beauty,391.42,21,Wed,COD,5
+388,27,Female,Beauty,297.96,19,Sat,Debit Card,1
+389,18,Female,Fashion,1118.77,16,Wed,Credit Card,1
+390,37,Male,Sports,1139.08,4,Sat,Credit Card,2
+391,54,Female,Electronics,168.25,13,Fri,UPI,2
+392,35,Female,Sports,676.12,9,Fri,Credit Card,1
+393,38,Male,Fashion,11.24,8,Sun,COD,4
+394,21,Female,Fashion,1466.65,2,Tue,Debit Card,4
+395,19,Female,Electronics,573.39,7,Fri,COD,2
+396,38,Female,Beauty,1868.48,10,Fri,Debit Card,5
+397,54,Female,Home,1406.95,12,Sat,Debit Card,1
+398,22,Male,Beauty,1033.56,17,Sun,Debit Card,4
+399,34,Female,Sports,2005.76,4,Wed,COD,4
+400,28,Male,Electronics,760.8,12,Wed,UPI,1
+401,58,Female,Fashion,1076.6,18,Thu,Debit Card,5
+402,48,Female,Beauty,1041.61,16,Wed,UPI,2
+403,45,Female,Electronics,904.43,18,Wed,Credit Card,1
+404,49,Female,Home,1510.04,18,Fri,Credit Card,5
+405,38,Female,Fashion,1103.27,19,Sat,Credit Card,3
+406,24,Male,Beauty,649.55,16,Sun,Credit Card,3
+407,27,Male,Fashion,574.76,19,Fri,Debit Card,5
+408,45,Male,Sports,577.47,14,Wed,Debit Card,2
+409,53,Female,Home,902.54,5,Wed,UPI,1
+410,37,Male,Home,595.46,19,Thu,Debit Card,4
+411,30,Female,Home,1622.86,11,Mon,COD,1
+412,36,Male,Sports,577.28,11,Wed,COD,2
+413,28,Male,Beauty,679.31,12,Tue,COD,3
+414,52,Male,Beauty,712.59,10,Thu,Credit Card,1
+415,51,Female,Beauty,2004.82,8,Sun,UPI,5
+416,21,Male,Beauty,791.36,21,Mon,COD,1
+417,30,Female,Beauty,615.91,1,Sat,Credit Card,1
+418,54,Male,Electronics,856.63,8,Fri,Debit Card,3
+419,19,Female,Sports,2790.23,24,Wed,UPI,3
+420,18,Female,Home,409.77,21,Tue,UPI,4
+421,57,Female,Beauty,911.85,18,Fri,COD,3
+422,42,Female,Beauty,619.92,11,Wed,Debit Card,3
+423,54,Female,Home,1320.28,7,Mon,UPI,1
+424,53,Female,Home,1659.95,17,Wed,UPI,3
+425,23,Female,Electronics,520.37,5,Sat,COD,1
+426,24,Female,Sports,1945.99,6,Wed,UPI,1
+427,21,Female,Fashion,1274.04,13,Tue,COD,5
+428,52,Female,Electronics,1086.94,23,Thu,Debit Card,1
+429,58,Male,Fashion,619.39,17,Fri,Debit Card,4
+430,51,Female,Electronics,385.55,1,Sat,Credit Card,1
+431,46,Male,Sports,1027.42,15,Fri,UPI,1
+432,22,Male,Sports,127.93,13,Wed,UPI,2
+433,44,Female,Fashion,464.09,24,Sun,UPI,4
+434,50,Male,Beauty,900.92,2,Tue,Credit Card,2
+435,27,Female,Beauty,1137.28,16,Thu,Credit Card,5
+436,23,Female,Beauty,2290.87,13,Wed,Credit Card,1
+437,51,Male,Fashion,388.22,1,Fri,Credit Card,4
+438,25,Female,Beauty,823.09,6,Wed,Credit Card,4
+439,48,Male,Home,1577.38,13,Sun,COD,5
+440,26,Male,Home,543.93,9,Mon,UPI,3
+441,38,Male,Sports,595.57,18,Sat,Credit Card,4
+442,25,Male,Fashion,737.53,21,Sun,COD,3
+443,21,Female,Beauty,630.53,12,Sun,UPI,5
+444,39,Female,Home,1620.36,2,Sun,Credit Card,3
+445,45,Female,Beauty,556.44,9,Thu,Credit Card,5
+446,21,Male,Electronics,347.24,1,Sun,Debit Card,1
+447,56,Female,Beauty,4068.6,13,Wed,Debit Card,1
+448,38,Male,Sports,145.53,19,Tue,UPI,1
+449,25,Male,Electronics,854.77,16,Sat,COD,2
+450,37,Male,Fashion,2374.88,12,Fri,UPI,4
+451,49,Male,Beauty,159.45,21,Sat,COD,5
+452,18,Male,Beauty,366.38,17,Mon,Debit Card,3
+453,23,Male,Electronics,624.25,14,Tue,UPI,5
+454,45,Female,Sports,1713.65,10,Fri,UPI,2
+455,48,Female,Sports,466.66,24,Mon,COD,3
+456,27,Female,Sports,2236.59,8,Sun,Credit Card,2
+457,37,Male,Fashion,530.86,20,Fri,Debit Card,3
+458,25,Male,Electronics,111.48,7,Thu,Credit Card,4
+459,39,Female,Home,3049.87,2,Wed,Credit Card,1
+460,55,Female,Fashion,583.3,12,Fri,Debit Card,1
+461,46,Female,Sports,764.1,9,Mon,Debit Card,4
+462,26,Male,Sports,1057.91,5,Thu,COD,4
+463,18,Female,Beauty,1109.37,16,Wed,Credit Card,1
+464,58,Female,Fashion,430.43,22,Thu,UPI,5
+465,56,Male,Electronics,267.61,20,Tue,UPI,3
+466,43,Male,Sports,1223.24,2,Sat,Debit Card,5
+467,28,Female,Home,987.77,11,Tue,Credit Card,5
+468,52,Female,Beauty,1296.56,22,Wed,Debit Card,4
+469,41,Male,Electronics,1760.69,8,Sun,Debit Card,1
+470,50,Male,Electronics,1540.04,21,Tue,UPI,3
+471,37,Male,Electronics,464.58,4,Wed,Credit Card,1
+472,44,Male,Beauty,482.01,24,Sun,Credit Card,1
+473,32,Female,Home,1429.7,15,Sat,COD,1
+474,50,Female,Sports,3944.89,16,Tue,COD,4
+475,24,Female,Beauty,396.07,5,Sat,Credit Card,1
+476,51,Female,Beauty,548.32,12,Sat,UPI,1
+477,59,Female,Home,437.08,5,Tue,COD,3
+478,22,Male,Electronics,623.32,1,Tue,Credit Card,4
+479,47,Male,Sports,1525.17,8,Wed,Debit Card,5
+480,45,Female,Fashion,1868.3,11,Sun,UPI,2
+481,35,Male,Electronics,1081.43,22,Fri,COD,1
+482,53,Female,Electronics,2524.75,20,Sun,Debit Card,1
+483,20,Female,Home,2709.2,2,Fri,COD,3
+484,38,Female,Fashion,493.87,19,Tue,Debit Card,5
+485,33,Female,Sports,796.94,24,Fri,Credit Card,2
+486,54,Male,Sports,2089.35,1,Thu,UPI,3
+487,59,Female,Sports,467.87,15,Tue,Debit Card,2
+488,22,Female,Home,1454.98,21,Thu,Credit Card,3
+489,31,Female,Fashion,1836.1,14,Fri,Debit Card,3
+490,48,Male,Fashion,561.69,6,Wed,Debit Card,4
+491,41,Female,Electronics,1137.6,21,Sat,COD,3
+492,52,Male,Beauty,726.56,3,Sat,Credit Card,5
+493,53,Male,Fashion,1133.65,13,Sun,Debit Card,4
+494,27,Female,Sports,1932.27,3,Mon,COD,2
+495,44,Male,Sports,2903.5,19,Wed,COD,4
+496,44,Male,Beauty,224.8,2,Wed,COD,2
+497,40,Female,Beauty,1314.37,24,Sat,UPI,2
+498,30,Female,Electronics,1533.81,15,Sat,Credit Card,2
+499,33,Male,Electronics,2200.41,18,Fri,UPI,3
+500,52,Female,Home,735.16,10,Wed,UPI,5
+501,44,Male,Sports,729.65,13,Sat,UPI,4
+502,56,Female,Home,1804.11,8,Sat,Debit Card,2
+503,34,Female,Sports,1064.48,24,Fri,COD,5
+504,58,Female,Home,2028.66,4,Mon,Credit Card,2
+505,18,Male,Electronics,1007.79,16,Fri,Debit Card,2
+506,28,Male,Fashion,774.33,2,Thu,COD,1
+507,29,Male,Beauty,244.04,8,Sun,UPI,2
+508,31,Female,Sports,248.14,24,Fri,Credit Card,1
+509,25,Male,Electronics,95.85,12,Thu,Debit Card,1
+510,48,Female,Electronics,366.51,8,Wed,Debit Card,2
+511,24,Female,Electronics,416.62,11,Wed,Debit Card,5
+512,48,Male,Home,403.08,9,Thu,COD,5
+513,33,Female,Beauty,949.47,15,Wed,Debit Card,3
+514,59,Male,Electronics,1222.78,20,Tue,COD,1
+515,56,Female,Home,204.67,10,Mon,Credit Card,5
+516,36,Male,Electronics,1748.77,17,Sun,Credit Card,5
+517,25,Female,Home,2720.71,10,Sat,Credit Card,3
+518,46,Female,Fashion,1948.66,24,Sun,Credit Card,1
+519,19,Male,Home,560.15,14,Fri,Debit Card,2
+520,59,Male,Sports,1353.5,22,Mon,UPI,1
+521,20,Female,Beauty,2490.2,6,Wed,Debit Card,4
+522,46,Male,Home,401.56,6,Mon,COD,5
+523,32,Female,Beauty,1089.16,14,Tue,Debit Card,3
+524,55,Female,Home,2104.31,10,Tue,Credit Card,1
+525,45,Female,Beauty,4117.72,22,Fri,Debit Card,3
+526,54,Female,Fashion,1561.73,3,Wed,COD,4
+527,49,Female,Sports,721.69,16,Sun,COD,2
+528,47,Male,Sports,2121.17,1,Wed,Debit Card,2
+529,47,Male,Sports,427.18,5,Tue,Debit Card,5
+530,51,Male,Home,2013.96,9,Thu,COD,1
+531,30,Female,Sports,564.46,7,Mon,COD,4
+532,50,Male,Electronics,1880.34,2,Tue,Credit Card,1
+533,59,Male,Electronics,3178.54,22,Mon,COD,1
+534,34,Male,Sports,1225.78,23,Fri,Credit Card,3
+535,20,Female,Sports,1377.29,8,Tue,Debit Card,5
+536,26,Male,Home,1111.59,21,Sat,COD,5
+537,28,Male,Sports,789.92,11,Fri,UPI,1
+538,44,Male,Beauty,1803.61,24,Thu,COD,1
+539,45,Female,Fashion,374.9,13,Thu,Credit Card,4
+540,19,Male,Home,1127.88,14,Wed,Credit Card,1
+541,18,Female,Home,885.54,23,Fri,UPI,5
+542,23,Female,Electronics,654.46,9,Tue,COD,3
+543,42,Male,Home,780.39,13,Mon,COD,4
+544,52,Female,Home,2280.44,17,Mon,COD,3
+545,33,Male,Fashion,674.05,4,Fri,UPI,1
+546,21,Female,Beauty,426.13,23,Tue,Debit Card,4
+547,55,Male,Fashion,1394.22,6,Wed,COD,3
+548,37,Male,Beauty,716.33,21,Thu,Debit Card,4
+549,42,Female,Electronics,742.47,11,Sun,Credit Card,2
+550,24,Male,Fashion,1637.79,9,Thu,UPI,2
+551,38,Female,Fashion,234.38,6,Wed,COD,5
+552,24,Male,Fashion,353.63,1,Sat,Debit Card,4
+553,46,Female,Sports,244.08,2,Tue,COD,4
+554,24,Female,Sports,1561.24,3,Sun,UPI,5
+555,20,Female,Fashion,964.79,10,Mon,UPI,2
+556,46,Female,Home,1363.96,15,Mon,COD,4
+557,46,Female,Electronics,443.22,8,Sat,Credit Card,5
+558,56,Male,Home,1764.67,24,Sat,COD,5
+559,55,Male,Electronics,1103.11,12,Mon,COD,4
+560,23,Female,Electronics,808.68,21,Tue,COD,2
+561,27,Male,Sports,536.6,6,Tue,Debit Card,3
+562,54,Male,Electronics,208.86,3,Fri,Credit Card,2
+563,31,Female,Fashion,357.15,3,Sun,UPI,4
+564,39,Female,Fashion,2864.67,5,Fri,Credit Card,4
+565,49,Female,Electronics,1854.08,15,Sun,COD,4
+566,35,Female,Sports,306.96,1,Wed,COD,2
+567,53,Male,Home,671.84,22,Wed,COD,3
+568,26,Male,Sports,1465.75,11,Mon,COD,3
+569,43,Female,Sports,585.39,6,Tue,Credit Card,5
+570,39,Male,Home,1733.27,18,Fri,UPI,5
+571,55,Male,Fashion,183.11,9,Mon,COD,1
+572,40,Female,Beauty,407.88,9,Sat,Debit Card,1
+573,34,Male,Sports,349.42,14,Fri,UPI,1
+574,43,Male,Fashion,233.91,14,Tue,Credit Card,1
+575,55,Female,Electronics,2350.75,21,Tue,Credit Card,3
+576,19,Male,Sports,527.12,17,Wed,Debit Card,4
+577,23,Male,Sports,1406.85,22,Sat,UPI,3
+578,24,Male,Electronics,608.37,24,Sun,Credit Card,3
+579,30,Female,Beauty,1839.42,2,Sun,COD,5
+580,44,Female,Beauty,449.14,7,Tue,COD,3
+581,28,Male,Home,586.73,15,Tue,COD,1
+582,32,Female,Electronics,976.1,12,Sat,UPI,5
+583,26,Male,Fashion,1397.15,24,Sat,Debit Card,1
+584,25,Female,Fashion,70.04,22,Sat,UPI,5
+585,23,Male,Beauty,2535.15,13,Mon,UPI,5
+586,21,Female,Home,1147.47,9,Tue,Credit Card,2
+587,28,Male,Home,1201.54,2,Sun,COD,5
+588,45,Male,Fashion,1203.52,23,Thu,UPI,2
+589,43,Female,Home,497.74,11,Mon,COD,4
+590,21,Male,Beauty,1010.02,17,Sat,Debit Card,1
+591,32,Male,Beauty,1283.71,11,Sat,Credit Card,3
+592,36,Female,Home,931.06,6,Wed,Debit Card,4
+593,23,Female,Beauty,436.02,22,Sun,COD,3
+594,22,Male,Beauty,992.81,12,Mon,UPI,1
+595,35,Male,Home,2049.34,20,Mon,COD,3
+596,23,Male,Beauty,946.97,5,Tue,COD,5
+597,48,Female,Electronics,831.91,7,Mon,COD,4
+598,42,Female,Beauty,1154.82,13,Fri,UPI,2
+599,21,Male,Sports,593.53,15,Thu,Credit Card,3
+600,23,Male,Fashion,2357.6,22,Sat,UPI,4
+601,58,Male,Electronics,1450.31,4,Fri,UPI,2
+602,54,Male,Home,588.25,24,Wed,Debit Card,1
+603,42,Female,Fashion,674.29,8,Sat,UPI,1
+604,51,Male,Sports,102.3,11,Thu,COD,4
+605,36,Male,Fashion,1260.54,12,Tue,COD,2
+606,51,Female,Beauty,146.63,9,Thu,COD,4
+607,32,Female,Fashion,663.06,23,Tue,COD,4
+608,25,Female,Home,1056.57,8,Mon,Credit Card,2
+609,51,Female,Beauty,944.73,9,Tue,Credit Card,5
+610,35,Male,Beauty,880.51,3,Wed,Debit Card,3
+611,47,Male,Sports,2881.52,4,Fri,Debit Card,3
+612,30,Female,Fashion,947.99,21,Thu,UPI,3
+613,50,Female,Sports,1647.46,5,Sun,UPI,4
+614,52,Male,Beauty,639.89,21,Fri,Debit Card,3
+615,41,Male,Beauty,462.73,5,Sun,Credit Card,4
+616,43,Male,Sports,1816.35,18,Sat,COD,4
+617,59,Female,Beauty,508.96,19,Sat,Debit Card,2
+618,18,Female,Fashion,368.74,22,Fri,Credit Card,1
+619,30,Female,Electronics,454.29,14,Sat,Credit Card,2
+620,27,Male,Sports,309.02,23,Fri,Debit Card,5
+621,36,Male,Home,1194.81,23,Sat,Credit Card,3
+622,22,Male,Electronics,221.02,16,Fri,COD,2
+623,25,Female,Home,1188.24,12,Mon,Credit Card,2
+624,21,Female,Beauty,693.57,12,Wed,UPI,2
+625,30,Male,Electronics,162.72,19,Sat,UPI,5
+626,55,Male,Beauty,444.01,22,Wed,Credit Card,5
+627,36,Female,Beauty,940.17,1,Tue,UPI,3
+628,25,Female,Sports,2344.03,10,Tue,Debit Card,1
+629,44,Female,Home,515.44,18,Tue,UPI,3
+630,47,Male,Fashion,419.06,18,Wed,Credit Card,1
+631,21,Male,Sports,487.47,2,Wed,UPI,1
+632,28,Female,Sports,600.32,9,Wed,Debit Card,5
+633,38,Male,Home,2197.28,4,Tue,Credit Card,5
+634,19,Female,Sports,458.92,4,Mon,UPI,2
+635,38,Male,Home,1798.77,3,Sat,Credit Card,3
+636,34,Male,Sports,1331.35,4,Sat,UPI,1
+637,46,Male,Electronics,382.58,20,Fri,Credit Card,1
+638,44,Female,Home,303.32,1,Sat,UPI,1
+639,41,Male,Fashion,3517.14,10,Wed,COD,2
+640,20,Female,Sports,3147.81,14,Sun,COD,5
+641,56,Male,Electronics,1348.03,14,Wed,Debit Card,5
+642,27,Female,Fashion,920.86,5,Thu,Debit Card,2
+643,20,Female,Sports,613.4,11,Wed,Debit Card,3
+644,59,Female,Sports,1353.37,17,Fri,Debit Card,3
+645,43,Female,Beauty,440.36,20,Sun,Debit Card,2
+646,54,Female,Sports,1411.76,17,Sat,UPI,5
+647,44,Male,Fashion,938.56,4,Tue,UPI,3
+648,22,Male,Fashion,422.53,1,Sun,COD,1
+649,59,Female,Electronics,2526.18,13,Thu,UPI,1
+650,28,Female,Beauty,1226.94,9,Fri,UPI,5
+651,30,Female,Electronics,2504.39,18,Sat,Debit Card,2
+652,58,Male,Electronics,479.77,16,Mon,Debit Card,2
+653,51,Female,Sports,1080.01,23,Fri,Credit Card,3
+654,55,Male,Electronics,52.67,1,Wed,Credit Card,5
+655,57,Female,Home,261.41,15,Sun,COD,5
+656,50,Male,Beauty,2049.39,7,Tue,Credit Card,3
+657,51,Female,Sports,650.0,16,Fri,Debit Card,5
+658,44,Male,Home,1512.77,22,Thu,UPI,5
+659,53,Male,Fashion,2000.29,19,Fri,COD,3
+660,43,Female,Beauty,589.42,4,Thu,COD,5
+661,42,Female,Fashion,1077.84,22,Thu,UPI,3
+662,36,Female,Fashion,203.72,20,Sun,COD,4
+663,38,Female,Sports,335.6,24,Fri,Credit Card,2
+664,48,Male,Home,1964.83,12,Thu,COD,2
+665,46,Male,Beauty,325.94,23,Tue,Debit Card,5
+666,26,Male,Sports,919.74,1,Wed,Debit Card,1
+667,36,Male,Electronics,890.47,5,Mon,Credit Card,1
+668,43,Male,Beauty,3181.24,5,Fri,Credit Card,2
+669,42,Male,Sports,1380.31,10,Thu,Credit Card,1
+670,57,Female,Beauty,1102.22,3,Wed,UPI,3
+671,46,Male,Beauty,2123.86,3,Thu,COD,3
+672,42,Male,Sports,667.5,9,Wed,COD,4
+673,36,Male,Fashion,1148.31,4,Sun,COD,1
+674,21,Female,Fashion,1546.67,11,Fri,Credit Card,2
+675,37,Male,Sports,187.94,5,Thu,UPI,4
+676,18,Female,Beauty,1210.24,4,Sun,Debit Card,5
+677,28,Male,Fashion,1662.73,5,Sat,UPI,3
+678,21,Male,Home,1577.34,3,Mon,Credit Card,2
+679,24,Female,Electronics,654.93,13,Mon,COD,2
+680,45,Male,Electronics,501.41,2,Sun,UPI,1
+681,53,Male,Home,438.65,16,Fri,Debit Card,2
+682,24,Female,Home,2855.65,17,Sat,Credit Card,5
+683,37,Female,Home,1646.3,13,Sat,COD,1
+684,52,Male,Beauty,439.32,4,Thu,Credit Card,1
+685,56,Male,Fashion,279.04,4,Fri,Debit Card,4
+686,38,Female,Home,616.78,10,Wed,Credit Card,1
+687,18,Female,Sports,655.39,16,Sun,COD,4
+688,54,Female,Electronics,2549.97,5,Sat,UPI,5
+689,59,Female,Electronics,3070.33,12,Fri,UPI,2
+690,20,Male,Home,1010.9,9,Mon,Debit Card,5
+691,51,Male,Fashion,690.93,10,Tue,COD,1
+692,30,Female,Home,425.33,10,Thu,Credit Card,2
+693,33,Male,Sports,843.65,14,Sat,UPI,2
+694,51,Female,Home,208.34,5,Tue,COD,3
+695,41,Female,Beauty,474.31,16,Mon,Credit Card,5
+696,30,Male,Home,851.61,2,Tue,Debit Card,4
+697,23,Female,Beauty,762.43,22,Sat,Credit Card,5
+698,56,Female,Fashion,778.76,21,Wed,Credit Card,5
+699,19,Male,Fashion,1389.52,22,Tue,COD,2
+700,28,Male,Sports,347.58,24,Fri,Debit Card,5
+701,24,Female,Fashion,678.66,17,Mon,UPI,5
+702,24,Male,Beauty,204.67,7,Thu,COD,5
+703,56,Male,Fashion,498.47,2,Mon,UPI,3
+704,56,Male,Beauty,2670.75,2,Sat,Credit Card,2
+705,29,Male,Sports,675.88,14,Fri,UPI,4
+706,39,Male,Beauty,1017.69,10,Mon,COD,1
+707,20,Male,Home,2210.49,21,Tue,COD,2
+708,30,Female,Fashion,1035.22,6,Tue,COD,3
+709,47,Male,Electronics,663.96,11,Wed,UPI,4
+710,27,Female,Home,389.76,2,Sun,Debit Card,1
+711,26,Female,Beauty,731.32,6,Fri,Debit Card,2
+712,23,Female,Home,663.77,15,Fri,Debit Card,1
+713,19,Male,Home,1247.59,10,Thu,Credit Card,3
+714,33,Male,Home,214.38,22,Thu,COD,5
+715,30,Female,Home,848.96,4,Thu,COD,1
+716,30,Female,Beauty,1360.06,24,Sat,Debit Card,2
+717,39,Female,Fashion,1361.29,18,Fri,UPI,3
+718,36,Female,Fashion,1169.77,11,Wed,COD,3
+719,43,Male,Home,1704.09,16,Thu,Debit Card,3
+720,31,Female,Electronics,663.72,24,Tue,UPI,5
+721,48,Male,Fashion,385.4,17,Sun,Debit Card,5
+722,46,Female,Beauty,209.32,7,Thu,Credit Card,2
+723,59,Male,Beauty,1070.11,7,Thu,UPI,3
+724,39,Male,Fashion,528.16,22,Fri,Credit Card,4
+725,24,Female,Beauty,1374.63,4,Sun,COD,3
+726,54,Female,Beauty,288.17,12,Mon,UPI,2
+727,58,Female,Sports,753.41,17,Mon,Debit Card,3
+728,44,Female,Beauty,1071.61,7,Sun,COD,3
+729,48,Male,Fashion,2017.62,5,Tue,Credit Card,4
+730,23,Male,Fashion,1277.78,8,Sat,UPI,2
+731,33,Male,Electronics,1632.34,15,Thu,Credit Card,3
+732,55,Male,Home,2403.16,6,Tue,UPI,5
+733,55,Male,Fashion,1895.45,5,Sat,UPI,1
+734,49,Female,Beauty,471.74,9,Tue,Credit Card,4
+735,50,Male,Electronics,2010.51,4,Sun,UPI,4
+736,34,Female,Sports,481.91,8,Thu,Credit Card,2
+737,50,Male,Electronics,320.96,24,Tue,Credit Card,5
+738,28,Male,Beauty,416.07,4,Tue,Credit Card,5
+739,30,Female,Fashion,701.88,12,Sun,Credit Card,5
+740,47,Male,Electronics,474.09,18,Wed,Debit Card,2
+741,18,Male,Beauty,271.54,9,Tue,Credit Card,2
+742,47,Female,Sports,405.4,22,Mon,Credit Card,2
+743,44,Male,Electronics,630.12,5,Sat,COD,3
+744,57,Female,Beauty,2515.47,5,Sat,UPI,3
+745,40,Male,Home,452.66,18,Sun,COD,4
+746,37,Female,Fashion,495.65,2,Wed,Credit Card,4
+747,23,Male,Beauty,1763.42,9,Fri,COD,1
+748,54,Male,Home,683.19,14,Thu,UPI,1
+749,37,Female,Fashion,798.42,9,Fri,Credit Card,4
+750,54,Female,Fashion,277.8,20,Thu,Debit Card,1
+751,23,Male,Fashion,1589.12,19,Wed,UPI,3
+752,46,Male,Home,1567.16,23,Fri,COD,4
+753,30,Male,Electronics,984.12,4,Mon,UPI,2
+754,44,Male,Home,744.07,13,Tue,COD,5
+755,37,Male,Home,1287.94,1,Sun,COD,2
+756,30,Female,Beauty,570.29,1,Thu,Debit Card,1
+757,56,Female,Beauty,1644.06,6,Fri,Credit Card,2
+758,25,Male,Sports,939.5,9,Thu,Debit Card,4
+759,34,Female,Home,1528.67,8,Sat,Debit Card,4
+760,47,Female,Home,2949.74,6,Tue,Debit Card,1
+761,18,Male,Sports,1064.86,16,Wed,UPI,4
+762,41,Male,Home,44.33,14,Wed,Debit Card,2
+763,33,Male,Home,2052.41,11,Sun,COD,5
+764,28,Female,Sports,1023.62,12,Mon,UPI,1
+765,21,Male,Sports,135.93,1,Mon,COD,5
+766,21,Female,Sports,1753.75,2,Wed,COD,3
+767,34,Female,Fashion,168.52,3,Thu,COD,5
+768,27,Female,Beauty,2299.9,1,Sat,Credit Card,4
+769,38,Female,Sports,182.86,15,Thu,Credit Card,2
+770,55,Female,Fashion,495.03,3,Thu,Credit Card,5
+771,35,Female,Beauty,1406.7,17,Thu,COD,5
+772,27,Female,Sports,671.37,7,Tue,UPI,2
+773,33,Female,Home,2369.35,11,Wed,COD,1
+774,56,Female,Home,1119.81,23,Fri,COD,2
+775,32,Male,Beauty,577.69,23,Wed,Debit Card,3
+776,51,Female,Electronics,730.04,15,Sun,UPI,5
+777,22,Female,Beauty,786.0,4,Mon,Credit Card,2
+778,34,Female,Fashion,2102.51,21,Sat,COD,5
+779,54,Female,Home,892.67,4,Thu,Debit Card,1
+780,25,Male,Home,1154.64,11,Sat,UPI,5
+781,41,Male,Sports,633.04,17,Sat,Debit Card,5
+782,45,Male,Fashion,524.55,20,Sun,COD,2
+783,25,Male,Electronics,749.45,7,Wed,Debit Card,1
+784,40,Female,Fashion,279.91,11,Thu,Debit Card,3
+785,52,Female,Fashion,1597.11,23,Sat,UPI,2
+786,48,Female,Fashion,2652.83,14,Sun,Debit Card,2
+787,34,Male,Fashion,356.52,14,Thu,Credit Card,1
+788,45,Female,Electronics,34.76,23,Tue,UPI,4
+789,29,Male,Fashion,1427.47,6,Tue,UPI,5
+790,41,Male,Electronics,1021.4,17,Thu,Credit Card,2
+791,32,Female,Beauty,292.6,2,Wed,Credit Card,1
+792,57,Male,Fashion,415.25,21,Sat,COD,2
+793,48,Male,Sports,172.65,8,Fri,UPI,1
+794,44,Female,Electronics,1217.41,3,Tue,Debit Card,1
+795,52,Female,Electronics,1296.5,11,Fri,Credit Card,3
+796,35,Male,Fashion,574.49,23,Fri,COD,1
+797,53,Male,Sports,646.27,1,Thu,COD,1
+798,25,Female,Sports,5598.09,2,Tue,Credit Card,4
+799,55,Male,Fashion,904.22,18,Thu,COD,5
+800,22,Male,Sports,701.26,17,Tue,Credit Card,3
+801,31,Male,Electronics,1634.79,18,Sun,Debit Card,5
+802,55,Female,Fashion,139.41,22,Mon,COD,2
+803,37,Male,Fashion,508.96,1,Wed,Debit Card,3
+804,26,Male,Fashion,2090.06,23,Sat,UPI,3
+805,50,Male,Beauty,1260.95,18,Mon,Debit Card,1
+806,35,Female,Fashion,1027.27,1,Sat,COD,4
+807,23,Male,Home,289.53,6,Wed,UPI,1
+808,54,Female,Home,1411.93,14,Wed,UPI,4
+809,19,Male,Electronics,409.88,23,Wed,COD,3
+810,47,Female,Beauty,1802.43,16,Tue,Credit Card,3
+811,23,Female,Beauty,203.62,9,Tue,UPI,4
+812,34,Female,Sports,2290.86,23,Wed,COD,1
+813,56,Female,Fashion,820.33,17,Mon,COD,1
+814,58,Male,Home,2253.8,10,Fri,UPI,3
+815,40,Female,Beauty,2235.89,2,Sat,Credit Card,1
+816,48,Male,Home,619.63,24,Wed,COD,3
+817,37,Female,Home,729.73,22,Fri,UPI,3
+818,22,Female,Fashion,2448.7,6,Sat,UPI,2
+819,38,Male,Home,1582.76,1,Mon,Debit Card,4
+820,28,Male,Electronics,1030.57,17,Fri,COD,4
+821,21,Male,Electronics,665.69,18,Tue,COD,2
+822,40,Female,Beauty,239.2,6,Mon,COD,2
+823,55,Female,Beauty,278.81,12,Tue,UPI,5
+824,47,Male,Sports,1743.37,23,Fri,COD,3
+825,59,Female,Home,441.21,5,Thu,Debit Card,5
+826,58,Female,Beauty,1660.2,10,Mon,COD,3
+827,35,Male,Fashion,2409.14,22,Sat,UPI,4
+828,58,Male,Beauty,1656.52,12,Sun,Credit Card,5
+829,48,Male,Electronics,206.07,22,Thu,UPI,3
+830,47,Male,Home,137.28,16,Wed,Credit Card,4
+831,51,Female,Electronics,664.71,2,Thu,Debit Card,4
+832,48,Female,Beauty,817.89,19,Sun,Debit Card,2
+833,55,Male,Beauty,1806.35,6,Tue,Debit Card,2
+834,42,Female,Electronics,647.54,7,Tue,Credit Card,5
+835,34,Female,Sports,442.38,24,Fri,Credit Card,1
+836,53,Female,Sports,1964.86,14,Fri,Credit Card,1
+837,57,Female,Beauty,831.51,13,Wed,UPI,4
+838,47,Female,Sports,410.73,3,Tue,COD,3
+839,19,Female,Electronics,743.32,21,Mon,COD,5
+840,41,Male,Home,596.21,23,Sun,UPI,5
+841,26,Female,Beauty,1245.06,1,Sat,Debit Card,5
+842,18,Female,Fashion,273.21,20,Sat,Debit Card,3
+843,41,Female,Sports,2626.7,4,Wed,COD,4
+844,55,Male,Sports,2724.58,23,Thu,COD,3
+845,44,Female,Fashion,771.99,20,Mon,UPI,5
+846,43,Female,Fashion,926.13,2,Wed,UPI,3
+847,43,Female,Electronics,277.9,24,Thu,COD,4
+848,24,Female,Electronics,246.87,14,Mon,UPI,1
+849,42,Female,Sports,939.84,4,Fri,COD,5
+850,33,Male,Home,687.7,13,Tue,Debit Card,1
+851,55,Female,Electronics,2259.6,20,Thu,UPI,2
+852,59,Female,Electronics,835.0,20,Tue,UPI,1
+853,35,Male,Beauty,1312.89,18,Thu,Debit Card,2
+854,34,Male,Beauty,324.27,18,Tue,COD,3
+855,23,Female,Electronics,867.06,17,Sat,UPI,2
+856,37,Female,Home,1515.58,16,Sun,UPI,1
+857,40,Female,Sports,90.59,23,Thu,Credit Card,4
+858,29,Male,Fashion,558.7,16,Tue,COD,4
+859,29,Female,Electronics,840.7,9,Sat,UPI,1
+860,51,Male,Home,734.86,11,Fri,UPI,1
+861,25,Female,Home,499.09,9,Tue,Debit Card,2
+862,44,Male,Home,355.43,18,Sat,COD,1
+863,25,Male,Electronics,687.73,21,Sun,COD,1
+864,50,Male,Electronics,302.49,13,Thu,COD,1
+865,54,Female,Home,330.95,16,Sat,UPI,1
+866,36,Female,Home,570.17,20,Sat,COD,5
+867,41,Female,Electronics,737.35,5,Sun,Debit Card,5
+868,39,Female,Sports,1527.76,10,Tue,Credit Card,4
+869,20,Female,Electronics,1052.66,15,Tue,Credit Card,2
+870,26,Male,Beauty,1645.17,4,Wed,UPI,4
+871,28,Female,Home,869.34,10,Sun,COD,4
+872,23,Female,Sports,156.63,10,Thu,Debit Card,2
+873,56,Female,Fashion,1391.92,17,Sat,COD,2
+874,56,Male,Electronics,115.97,8,Tue,Credit Card,4
+875,54,Female,Home,540.98,14,Sun,Debit Card,1
+876,19,Female,Electronics,246.89,2,Thu,COD,1
+877,54,Female,Fashion,326.82,17,Wed,Credit Card,3
+878,23,Male,Electronics,903.84,9,Thu,Debit Card,3
+879,23,Female,Sports,3451.37,2,Thu,Debit Card,3
+880,56,Female,Fashion,503.3,16,Sun,COD,4
+881,53,Male,Beauty,416.05,22,Thu,Debit Card,2
+882,42,Female,Beauty,627.38,12,Mon,Credit Card,5
+883,33,Male,Home,1205.84,14,Tue,Debit Card,2
+884,38,Female,Beauty,1265.52,20,Sun,Credit Card,5
+885,27,Female,Electronics,606.95,13,Mon,COD,2
+886,22,Male,Sports,664.76,10,Tue,COD,2
+887,42,Male,Beauty,913.73,10,Tue,Credit Card,5
+888,48,Female,Home,827.04,17,Wed,Debit Card,1
+889,20,Female,Electronics,1256.41,4,Mon,COD,3
+890,37,Female,Home,1491.71,6,Sun,Credit Card,4
+891,21,Female,Home,246.33,6,Mon,Debit Card,4
+892,31,Female,Sports,907.65,2,Fri,Credit Card,1
+893,29,Male,Sports,559.74,4,Wed,COD,1
+894,31,Female,Home,535.2,6,Sat,Credit Card,4
+895,54,Male,Home,161.95,18,Tue,Debit Card,5
+896,35,Female,Beauty,2952.05,1,Tue,Debit Card,4
+897,44,Female,Beauty,2214.21,15,Fri,Debit Card,2
+898,24,Female,Fashion,659.01,13,Tue,COD,5
+899,52,Male,Sports,822.63,4,Mon,UPI,1
+900,39,Female,Beauty,893.12,12,Sat,COD,4
+901,38,Female,Home,766.2,14,Sun,Credit Card,1
+902,35,Male,Beauty,220.37,5,Sun,COD,5
+903,55,Male,Fashion,1207.07,11,Fri,Debit Card,2
+904,43,Female,Beauty,365.02,6,Fri,UPI,2
+905,39,Female,Home,2802.81,10,Tue,Debit Card,1
+906,54,Female,Beauty,2200.14,23,Tue,COD,5
+907,22,Female,Beauty,834.81,22,Fri,Debit Card,2
+908,52,Male,Sports,1005.22,4,Sat,UPI,2
+909,29,Male,Sports,368.52,13,Mon,UPI,2
+910,52,Female,Fashion,2288.29,13,Tue,COD,5
+911,51,Male,Fashion,817.06,18,Tue,UPI,2
+912,37,Male,Beauty,1029.68,10,Fri,Credit Card,5
+913,29,Male,Sports,1274.19,19,Sun,COD,1
+914,51,Male,Sports,379.99,11,Wed,Credit Card,5
+915,43,Male,Beauty,4724.58,21,Sat,COD,1
+916,51,Female,Sports,412.05,1,Mon,Debit Card,1
+917,49,Female,Electronics,700.2,13,Tue,UPI,2
+918,24,Male,Home,885.47,18,Sat,Debit Card,1
+919,43,Female,Electronics,729.72,10,Sun,Debit Card,1
+920,42,Male,Electronics,355.38,6,Sun,Debit Card,3
+921,56,Male,Electronics,1740.44,3,Tue,UPI,3
+922,34,Male,Sports,678.26,2,Wed,COD,3
+923,41,Male,Beauty,1360.61,4,Tue,UPI,4
+924,44,Male,Fashion,1065.75,20,Thu,UPI,5
+925,21,Female,Home,1006.49,8,Sun,Credit Card,5
+926,44,Female,Home,987.08,21,Sat,Credit Card,3
+927,47,Female,Electronics,1774.07,6,Sun,UPI,2
+928,20,Female,Fashion,1245.56,23,Fri,COD,3
+929,23,Female,Beauty,1473.16,12,Tue,UPI,5
+930,25,Female,Fashion,698.6,19,Sat,UPI,3
+931,33,Female,Fashion,1064.88,24,Sun,COD,2
+932,32,Male,Home,1276.1,3,Thu,Credit Card,5
+933,53,Female,Sports,2547.39,23,Tue,Credit Card,1
+934,57,Female,Electronics,202.32,19,Fri,Debit Card,2
+935,25,Male,Sports,1418.22,11,Thu,UPI,4
+936,56,Female,Home,176.39,12,Thu,UPI,3
+937,47,Male,Fashion,872.9,14,Sun,Credit Card,5
+938,29,Female,Electronics,229.32,17,Fri,Credit Card,2
+939,21,Male,Beauty,512.92,10,Sun,Debit Card,4
+940,31,Female,Beauty,1080.28,21,Sun,UPI,5
+941,42,Male,Fashion,481.94,24,Wed,Credit Card,5
+942,22,Female,Sports,1120.61,2,Wed,COD,3
+943,40,Male,Sports,904.65,23,Fri,UPI,2
+944,47,Female,Electronics,941.97,20,Tue,Credit Card,1
+945,56,Female,Home,1057.22,7,Mon,COD,5
+946,29,Male,Sports,147.82,17,Tue,Debit Card,2
+947,32,Male,Beauty,161.01,18,Thu,UPI,4
+948,36,Female,Beauty,1430.78,6,Mon,COD,1
+949,43,Female,Beauty,228.06,16,Thu,Debit Card,5
+950,21,Female,Sports,529.53,8,Thu,COD,3
+951,55,Male,Fashion,1133.93,5,Sun,Credit Card,3
+952,25,Male,Sports,334.85,12,Sun,UPI,1
+953,47,Male,Sports,858.08,2,Fri,Credit Card,5
+954,32,Male,Electronics,1497.61,3,Sat,Credit Card,5
+955,29,Male,Home,134.47,5,Wed,Credit Card,4
+956,27,Male,Sports,399.14,11,Wed,COD,4
+957,29,Female,Sports,1366.0,12,Wed,COD,3
+958,34,Male,Home,2012.09,18,Wed,COD,3
+959,57,Female,Beauty,682.81,9,Mon,COD,5
+960,19,Male,Home,846.61,1,Wed,COD,2
+961,36,Male,Sports,1246.12,4,Fri,Debit Card,4
+962,46,Male,Fashion,684.17,3,Tue,UPI,1
+963,18,Female,Electronics,1271.06,3,Thu,Credit Card,1
+964,39,Male,Electronics,2238.85,14,Tue,Credit Card,1
+965,42,Female,Home,617.08,18,Mon,Debit Card,3
+966,27,Female,Home,2658.89,13,Fri,COD,2
+967,26,Male,Beauty,1309.99,21,Thu,COD,1
+968,36,Male,Electronics,1445.77,8,Mon,UPI,3
+969,29,Male,Home,632.1,10,Sat,Credit Card,4
+970,46,Female,Sports,3580.73,24,Fri,Credit Card,4
+971,35,Female,Sports,406.52,7,Thu,COD,2
+972,33,Male,Fashion,367.68,23,Sun,UPI,3
+973,21,Male,Fashion,763.48,20,Wed,UPI,5
+974,42,Male,Home,1380.08,15,Sun,Debit Card,4
+975,39,Female,Beauty,95.08,14,Thu,Credit Card,3
+976,46,Female,Beauty,985.45,1,Mon,Debit Card,2
+977,39,Male,Beauty,695.15,21,Mon,COD,4
+978,32,Male,Beauty,584.07,5,Sat,Debit Card,3
+979,19,Male,Electronics,873.56,1,Thu,UPI,5
+980,30,Female,Beauty,1313.24,5,Fri,COD,5
+981,29,Female,Fashion,969.45,19,Fri,Debit Card,2
+982,43,Female,Fashion,2872.35,19,Wed,COD,4
+983,57,Male,Electronics,518.8,4,Sun,Credit Card,2
+984,29,Female,Home,1239.82,16,Mon,Credit Card,5
+985,44,Male,Sports,1862.73,23,Wed,Credit Card,2
+986,52,Female,Fashion,664.67,3,Wed,UPI,4
+987,19,Male,Fashion,1336.77,24,Fri,UPI,4
+988,34,Female,Electronics,771.08,2,Sat,Credit Card,3
+989,19,Female,Fashion,3560.94,22,Wed,Credit Card,3
+990,34,Male,Sports,892.7,11,Tue,UPI,1
+991,51,Female,Electronics,446.98,21,Wed,COD,3
+992,51,Male,Beauty,1756.57,9,Sun,COD,1
+993,56,Female,Beauty,202.63,10,Sun,Credit Card,3
+994,58,Male,Beauty,695.7,16,Wed,Credit Card,4
+995,26,Male,Sports,78.82,14,Sat,Debit Card,4
+996,31,Female,Home,1877.05,16,Mon,UPI,2
+997,37,Female,Fashion,762.66,20,Thu,COD,4
+998,50,Female,Sports,1685.61,15,Wed,UPI,4
+999,41,Male,Home,699.12,7,Wed,Credit Card,1
+1000,22,Male,Electronics,1606.22,6,Sun,Debit Card,2
